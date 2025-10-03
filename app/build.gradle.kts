@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.lab_3"
+    namespace = "com.example.lab3"
     compileSdk = 36
 
     defaultConfig {

@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Application du Laboratoire 3</string>
+    <string name="enter_name">Entrez votre nom</string>
+    <string name="name_hint">Tapez votre nom</string>
+    <string name="next">Suivant</string>
+    <string name="welcome">Bienvenue</string>
+    <string name="thank_you">Merci</string>
+    <string name="dont_call_me" tools:ignore="StringEscaping">Ne m'appelez pas comme ça</string>
+</resources>
